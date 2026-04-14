@@ -1,0 +1,119 @@
+.admin-orders-page {
+  padding: 2rem;
+}
+
+.admin-orders-page h1 {
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.orders-container {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.no-orders {
+  padding: 2rem;
+  text-align: center;
+  color: #999;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table thead {
+  background: #f5f5f5;
+  border-bottom: 2px solid #eee;
+}
+
+.orders-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+}
+
+.orders-table tr {
+  border-bottom: 1px solid #eee;
+}
+
+.orders-table tr:hover {
+  background: #f9f9f9;
+}
+
+.orders-table td {
+  padding: 1rem;
+  color: #666;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-badge.preparing {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.status-badge.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.status-btn {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.status-btn.preparing {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.status-btn.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-btn:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .orders-table {
+    font-size: 0.85rem;
+  }
+
+  .orders-table th,
+  .orders-table td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}

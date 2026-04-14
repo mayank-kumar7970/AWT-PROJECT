@@ -1,0 +1,123 @@
+.restaurant-management-page {
+  padding: 2rem;
+}
+
+.restaurant-management-page h1 {
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.restaurant-form {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.restaurant-form input,
+.restaurant-form select {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.restaurant-form input:focus,
+.restaurant-form select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.submit-btn {
+  grid-column: span 1;
+  padding: 0.75rem 1.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #764ba2;
+}
+
+.restaurants-table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.restaurants-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.restaurants-table thead {
+  background: #f5f5f5;
+  border-bottom: 2px solid #eee;
+}
+
+.restaurants-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+}
+
+.restaurants-table tr {
+  border-bottom: 1px solid #eee;
+}
+
+.restaurants-table tr:hover {
+  background: #f9f9f9;
+}
+
+.restaurants-table td {
+  padding: 1rem;
+  color: #666;
+}
+
+.delete-btn {
+  padding: 0.5rem 1rem;
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #ee5a6f;
+}
+
+@media (max-width: 768px) {
+  .restaurant-form {
+    grid-template-columns: 1fr;
+  }
+
+  .restaurants-table {
+    overflow-x: auto;
+  }
+
+  .restaurants-table table {
+    font-size: 0.85rem;
+  }
+
+  .restaurants-table th,
+  .restaurants-table td {
+    padding: 0.75rem 0.5rem;
+  }
+}
